@@ -22,7 +22,7 @@ window.MELTWATER = {
     branch: []
   },
   // How strongly things react to the mouse. 1 is normal, 0.5 is calmer, 2 is livelier.
-  mouse: 1,
+  mouse: 1.6,
   // Your repository address. Left empty, it is worked out on GitHub Pages.
   repo: ""
 };
