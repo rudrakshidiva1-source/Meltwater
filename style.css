@@ -156,7 +156,7 @@ h2{font-family:var(--display);font-size:clamp(38px,4.9vw,72px);line-height:1.04;
 .todo b{font-family:var(--display);font-weight:400;font-size:28px;line-height:1.15;margin-bottom:.15em}
 .todo li,.todo label{border-color:#cfdcea}
 #picked{font-style:italic}
-.next{position:relative;background:linear-gradient(180deg,rgba(13,50,74,.80),rgba(16,66,96,.86)),url(water.webp) center/cover;padding:clamp(72px,8vw,120px) 0 clamp(40px,4vw,60px)}
+.next{position:relative;background:linear-gradient(180deg,rgba(13,50,74,.80),rgba(16,104,122,.86)),url(water.webp) center/cover;padding:clamp(72px,8vw,120px) 0 clamp(40px,4vw,60px)}
 .next::before{background-image:radial-gradient(circle at 50% 100%,#1b4f6d 17px,transparent 17.6px)}
 .next p{font-family:var(--script);font-weight:400;font-size:clamp(44px,5.4vw,84px);line-height:1.12;color:#fff;text-shadow:0 0 26px rgba(170,215,255,.65),0 0 60px rgba(255,175,215,.35);max-width:14em}
 .next small{font-size:18px;font-style:italic;margin-top:44px}
