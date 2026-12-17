@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Melting ice | Meltwater</title>
+<meta name="claude:search" content="Melt a 3D iceberg with your hand and see how fast the ice sheets of Greenland and Antarctica are shrinking.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Melt a 3D iceberg with your hand and see how fast the ice sheets of Greenland and Antarctica are shrinking.">
+<meta property="og:image" content="preview.jpg">
+<meta name="theme-color" content="#17455f">
+<link rel="icon" href="icon-32.png" sizes="32x32" type="image/png"><link rel="icon" href="icon.png" sizes="256x256" type="image/png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="flow" data-page="ice">
+<div class="top"><canvas aria-hidden="true"></canvas><a class="home-link" href="index.html"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M9.5 6h-7M5.4 3 2.4 6l3 3"/></svg>back to the pond</a>
+<header><h1 aria-label="melting ice"><span>melting </span><em>ice</em></h1><p>Greenland and Antarctica lose about 399 billion tonnes of ice a year.</p></header></div>
+<main>
+<section class="scene berg"><canvas id="berg" role="img" aria-label="A 3D iceberg with a tenth of its volume above the water. Press to melt it."></canvas>
+<div class="note"><output id="lost">0 tonnes</output><p>of ice sheet lost since you opened this page, at the average rate since 2002.</p>
+<p id="left" role="status">Press and hold the ice to melt it. Drag to turn it.</p>
+<div class="row"><button class="btn" id="melt" type="button">Hold to warm it</button><button class="btn" id="freeze" type="button">Refreeze</button></div></div></section>
+<section class="say lead"><div class="deco" aria-hidden="true"><img class="sw" src="swan2.webp" alt=""><img class="b1" src="bubble1.webp" alt=""><img class="ly" src="lily2.webp" alt=""></div><div class="wrap"><h2>You can refreeze this one</h2>
+<p>Ice sheets and glaciers sit on land, so their meltwater adds to the sea. Sea ice already floats, so losing it barely changes the water level. It does remove a bright surface that reflects sunlight, and the dark water beneath absorbs more heat.</p></div></section>
+<section class="say pearls"><div class="wrap"><ul class="facts"><li><b>264 billion t</b>Ice Greenland loses each year, on average since 2002. Antarctica loses about 135 billion more.</li>
+<li><b>4.60m km²</b>Arctic sea ice at its 2025 summer minimum. That is 1.62 million km² below the 1981 to 2010 average.</li>
+<li><b>8 of 10</b>The ten worst years for glacier loss since 1950 include eight since 2016.</li>
+</ul></div></section>
+</main>
+<section class="next"><div class="wrap"><div class="row"><p>All that water goes somewhere.</p><a class="btn" href="seas.html">see rising seas<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9 9 3M4.4 3H9v4.6"/></svg></a></div><small><a href="index.html">the pond</a><a data-repo hidden href="#">Code on GitHub</a></small></div></section>
+<script src="config.js"></script>
+<script src="art.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
